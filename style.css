@@ -1,0 +1,164 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif; 
+}
+.semua {
+    width: 100%;
+    height: 100vh;
+}
+.atas {
+    width: 100%;
+    height: 15vh;
+    background-color: rgba(0, 0, 0, 0.5);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.logo {
+    width: 40%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+
+}
+.menu {
+    width: 60%;
+    height: 15vh;
+    display: flex;
+    justify-content: end;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+    text-decoration: underline;
+}
+.home {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.about {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.solution {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.service  {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.login {
+    width: 20%;
+    height: 15vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: antiquewhite;
+    font-weight: bold;
+}
+.tesa {
+    width: 100%;
+    height: 23vh;
+    display: flex;
+    justify-content: center;
+    align-items: end;
+}
+.tesa h1 {
+    color: antiquewhite;
+    font-size: 50px;
+}
+.tata {
+    width: 100%;
+    height: 20vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.tata h1 {
+    color: antiquewhite;
+    font-size: 95px;
+    font-weight: bold;
+}
+.tahu {
+    width: 100%;
+    height: 10vh;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+}
+.tahu p {
+    width: 70%;
+    color: antiquewhite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+.tapi {
+    width: 100%;
+    height: 10vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 2%;
+}
+.satu {
+    width: 50%;
+    height: 10vh;
+
+    display: flex;
+    justify-content: end;
+    align-items: center;
+}
+.satu button {
+    width: 23%;
+    height: 7vh;
+    background-color: antiquewhite;
+    color: black;
+    border-radius: 25px;
+}
+.dua {
+    width: 50%;
+    height: 10vh;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+}
+.dua button {
+    width: 23%;
+    height: 7vh;
+    background-color: antiquewhite;
+    color: black;
+    border-radius: 25px;
+}
